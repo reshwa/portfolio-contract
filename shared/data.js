@@ -44,10 +44,11 @@ window.RV = {
     problem: "Workout logs record sets and reps, but they rarely show what the week did to your body. Huzo's promise is in its launch line: your week, mapped, not just logged.",
     product: [
       ["Core logging loop", "Start an activity, log sets, then validate it so it counts toward the week."],
-      ["Weekly muscle map", "Every set lights up the muscles it trained, front and back, for the day and the week."],
+      ["Weekly muscle map", "Every set lights up the muscles it trained, front and back, in four styles including a 3D figure."],
+      ["Exercise library", "154 exercises, each with a 3D demo that colours in the muscles doing the work."],
       ["Crew", "Shared streaks for groups of 2 to 5 lifters, so training partners keep each other going."],
       ["History and insights", "Each past week keeps its own map, with trends, volume and streaks over time."],
-      ["Programs", "Build a plan or start from a template, then reuse it every week."]
+      ["Programs", "Build a plan or start from one of 12 templates, then reuse it every week."]
     ],
     gtm: [
       ["Partnerships", "2 outreach playbooks, one for creators and one for gyms."],
@@ -57,10 +58,10 @@ window.RV = {
     ],
     outcome: "Launched on Google Play and the web. The active user base is growing steadily.",
     shots: [
-      ["assets/huzo-dashboard.jpg", "Today: the muscle map fills in as you log"],
-      ["assets/huzo-session.jpg", "A live session, with Crew one tap away"],
+      ["assets/huzo-dashboard.jpg", "This week: the muscle map fills in as you log"],
+      ["assets/huzo-session.jpg", "A live session, with the rest timer running"],
       ["assets/huzo-validated.jpg", "Validated: the workout counts toward the week"],
-      ["assets/huzo-history-heat.jpg", "History: every week keeps its own map"],
+      ["assets/huzo-demo.jpg", "Every exercise has a 3D demo"],
       ["assets/huzo-insights.jpg", "Insights: workouts, sets, volume and streaks"],
       ["assets/huzo-programs.jpg", "Programs: reusable plans from templates"]
     ],
@@ -131,8 +132,8 @@ window.RV = {
       title: "Speak anywhere on a Mac, and clean text lands at the cursor without leaving the machine.",
       status: "Working app, released as a DMG",
       role: "Solo: product, design and engineering",
-      stack: ["TypeScript", "Electron", "whisper.cpp on Metal", "Ollama"],
-      metric: { n: "On-device", l: "speech, cleanup and history by default" },
+      stack: ["TypeScript", "Electron", "Parakeet and Whisper, on-device", "Ollama"],
+      metric: { n: "0.4 s", l: "average wait for clean text on an M1, down from 3.1 s" },
       problem: "Dictation tools usually send your voice to a server and paste a raw transcript. Snera keeps the whole loop on the laptop and hands back text you would actually send.",
       does: [
         ["Hold to talk", "Hold Option and Space to dictate, or tap once for sticky mode. A live pill shows the waveform, a timer and partial text."],
@@ -142,17 +143,18 @@ window.RV = {
         ["History with insights", "Words per minute, streaks and top apps, with audio replay."]
       ],
       how: [
-        "Mic capture through ffmpeg",
-        "whisper.cpp on Apple Silicon transcribes 2.5 second segments on a warm server",
+        "Its own recorder captures the microphone on Apple silicon",
+        "A small English model listens while you talk; a larger one decides when the small one is unsure",
         "Cleanup by local Ollama, a cloud key you bring, or a rule engine that needs nothing",
         "Clean text pasted at the cursor and saved to local history"
       ],
       decisions: [
         ["Private by default", "Speech, cleanup and history stay on the device. A Local-Only mode refuses every network path."],
         ["Never fully broken", "With no model installed, a rule engine still cleans the text, so the core promise holds."],
-        ["Keep the model warm", "A resident whisper server avoids reloading the model, so each segment comes back fast."]
+        ["Measure the trade-off", "Three speed levels, each with a published wait and error rate, so people choose with numbers instead of adjectives."]
       ],
-      proof: [["4", "writing styles: email, commit, jira, raw"], ["2.5s", "segments transcribed while you speak"], ["0", "network calls in Local-Only mode"]]
+      also: "Android and iOS voice keyboards share the same clean-up rules. Both build and pass their tests; neither has been tried on a phone yet.",
+      proof: [["0.4 s", "average wait at the default level, was 3.1 s"], ["3", "speed levels with measured accuracy"], ["0", "network calls in Local-Only mode"]]
     },
     {
       id: "killer", name: "Killer", icon: "assets/app-killer.svg", hue: "#ff4d5e", glyph: "K",
@@ -183,7 +185,7 @@ window.RV = {
         ["One encode", "All overlays are composited into a single track, so each clip renders in one pass."],
         ["No keys needed", "Runs locally end to end; AI providers are optional."]
       ],
-      proof: [["3.1x", "faster than real time"], ["227", "automated tests"], ["100", "point rubric across 5 signals"]]
+      proof: [["3.1x", "faster than real time"], ["263", "automated tests"], ["100", "point rubric across 5 signals"]]
     },
     {
       id: "kelven", name: "Kelven", icon: "assets/app-kelven.svg", hue: "#f2994a", glyph: "Kv",
@@ -221,12 +223,13 @@ window.RV = {
       status: "Desktop bundles for Mac, Windows and Linux",
       role: "Solo: product and engineering",
       stack: ["TypeScript", "Node", "MCP server"],
-      metric: { n: "26 tools", l: "in its MCP server, plus 29 CLI commands" },
+      metric: { n: "34 tools", l: "in its MCP server, plus 41 CLI commands" },
       problem: "Marketing a new app means brand, content, SEO, social, email and outreach at the same time. GrowthOS puts all of it in one local workspace.",
       does: [
         ["Plan and write", "Brand, content, social, email and ads, with or without an AI key."],
         ["Audit", "SEO, conversion, app store and AI search audits, including llms.txt and schema."],
         ["Launch", "Readiness checks, playbooks, a calendar and auto-scheduling."],
+        ["Make", "Landing pages, link and QR codes, and one post reworked for ten channels."],
         ["Frames", "A motion designer that renders marketing video."],
         ["Council", "A review step that critiques work before it ships."]
       ],
@@ -241,7 +244,7 @@ window.RV = {
         ["Useful without AI", "Template mode works with no key; AI improves the output when present."],
         ["Built for marketers", "Bundles include the runtime, so it runs without Node or a terminal."]
       ],
-      proof: [["26", "MCP tools"], ["29", "CLI commands"], ["30+", "open-source projects studied"]]
+      proof: [["34", "MCP tools"], ["41", "CLI commands"], ["30+", "open-source projects studied"]]
     },
     {
       id: "floapi", name: "FLOAPI", icon: "assets/app-floapi.svg", hue: "#5b8cff", glyph: "F",

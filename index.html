@@ -10,8 +10,9 @@
 <meta property="og:title" content="Reshwadithya V B, The Contract">
 <meta property="og:description" content="Portfolio of Reshwadithya V B: product, strategy and business development. MBA, IIFT Delhi. U15 World Bridge Champion.">
 <meta property="og:url" content="https://reshwa.github.io/portfolio-contract/">
-<meta property="og:image" content="https://reshwa.github.io/portfolio-contract/assets/headshot.jpg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://reshwa.github.io/portfolio-contract/assets/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%230f4f3f%22/%3E%3Cpath%20d%3D%22M11%2025V8h6.2a5%205%200%200%201%200%2010H11m6%200%205%207%22%20fill%3D%22none%22%20stroke%3D%22%23f6f1e4%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..700&family=Hanken+Grotesk:ital,wght@0,300..800;1,400&display=swap">
@@ -32,7 +33,7 @@ html{-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 body{margin:0;background:var(--baize);background-image:radial-gradient(120% 80% at 50% 0%,#135a48 0%,transparent 60%),radial-gradient(90% 60% at 50% 120%,var(--baize-deep) 0%,transparent 70%);color:var(--card);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--baize-deep)}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.07;background-image:url(assets/grain.png);transform:translateZ(0)}
 a{color:inherit}
 img{max-width:100%;height:auto}
 :focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:6px}
@@ -45,7 +46,7 @@ h1,h2,h3,h4,p,figure{margin:0}
 
 /* auction nav */
 .auction{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;justify-content:center;padding-block:14px;pointer-events:none}
-.auction ol{pointer-events:auto;list-style:none;margin:0;padding:6px;display:flex;gap:6px;background:rgba(10,51,41,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(216,180,106,.28);border-radius:16px;box-shadow:0 18px 40px -18px rgba(0,0,0,.55);max-width:calc(100% - 24px);overflow-x:auto;scrollbar-width:none}
+.auction ol{pointer-events:auto;list-style:none;margin:0;padding:6px;display:flex;gap:6px;background:rgba(10,51,41,.97);border:1px solid rgba(216,180,106,.28);border-radius:16px;box-shadow:0 18px 40px -18px rgba(0,0,0,.55);max-width:calc(100% - 24px);overflow-x:auto;scrollbar-width:none}
 .auction ol::-webkit-scrollbar{display:none}
 .auction a{display:flex;align-items:baseline;gap:8px;text-decoration:none;white-space:nowrap;background:var(--card);color:var(--ink);border-radius:9px;padding:7px 12px 7px 10px;font-size:14px;font-weight:600;box-shadow:inset 0 -2px 0 var(--card-edge);transition:transform .45s var(--spring),box-shadow .45s var(--spring)}
 .auction a b{font-family:var(--display);font-size:17px;font-weight:700}
@@ -475,7 +476,7 @@ td.res.win{color:var(--pip-red)}
       return '<article class="board feature"><div class="board-in"><div>'+meta+'</div><p class="head" style="margin-top:20px">'+F(r.headline)+'</p>'+pts+
         '<div class="chips">'+H.stack.map(function(s){return '<span>'+E(s)+'</span>'}).join('')+'</div>'+
         '<div class="f-acts"><a class="btn inked sm" href="#huzo">Read the Huzo board <span class="knob" aria-hidden="true">'+RIGHT+'</span></a><a class="lk" href="'+H.site+'" target="_blank" rel="noopener">explore.huzo.app</a><a class="lk" href="'+H.play+'" target="_blank" rel="noopener">Google Play</a></div></div>'+
-        '<div class="phones" aria-label="Huzo app screens"><div class="phone"><img src="assets/huzo-history-heat.jpg" alt="Huzo history with the weekly heat map" loading="lazy" width="495" height="1100"></div><div class="phone"><img src="assets/huzo-dashboard.jpg" alt="Huzo Today screen with the muscle map" width="495" height="1100"></div><div class="phone"><img src="assets/huzo-validated.jpg" alt="Huzo workout validated confirmation" loading="lazy" width="495" height="1100"></div></div></div></article>';
+        '<div class="phones" aria-label="Huzo app screens"><div class="phone"><img src="assets/huzo-demo.jpg" alt="Huzo exercise screen with a 3D demo" loading="lazy" width="508" height="1100"></div><div class="phone"><img src="assets/huzo-dashboard.jpg" alt="Huzo Today screen with the muscle map" width="508" height="1100"></div><div class="phone"><img src="assets/huzo-validated.jpg" alt="Huzo workout validated confirmation" loading="lazy" width="508" height="1100"></div></div></div></article>';
     }
     var res=RESULT[r.id];
     return '<article class="board"><div class="board-in">'+meta+(res?'<div class="result"><b>'+F(res[0])+'</b><span>'+E(res[1])+'</span></div>':'')+'</div><div><p class="head">'+F(r.headline)+'</p>'+pts+'</div></div></article>';
@@ -516,7 +517,7 @@ td.res.win{color:var(--pip-red)}
       blk('The problem','<p class="lede-p">'+F(b.problem)+'</p>');
     if(isH){
       pg+=blk('The product',dlist(H.product))+
-        blk('Screens','<div class="strip" tabindex="0" aria-label="Huzo screens, scroll sideways for more">'+H.shots.map(function(s){return '<figure><img src="'+s[0]+'" alt="'+E(s[1])+'" width="495" height="1100" loading="lazy"><figcaption>'+E(s[1])+'</figcaption></figure>'}).join('')+'</div>')+
+        blk('Screens','<div class="strip" tabindex="0" aria-label="Huzo screens, scroll sideways for more">'+H.shots.map(function(s){return '<figure><img src="'+s[0]+'" alt="'+E(s[1])+'" width="508" height="1100" loading="lazy"><figcaption>'+E(s[1])+'</figcaption></figure>'}).join('')+'</div>')+
         blk('Go-to-market',dlist(H.gtm)+'<div class="cardimg"><img src="'+H.card[0]+'" alt="'+E(H.card[1])+'" width="720" height="900" loading="lazy"><p>'+E(H.card[1])+'. The launch line, audience and channel plan came out of my own marketing workspace, <a href="#growthos">GrowthOS</a>.</p></div>')+
         blk('Outcome','<p class="lede-p">'+F(H.outcome)+'</p>');
     }else{

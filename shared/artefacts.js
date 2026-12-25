@@ -234,7 +234,7 @@
 
   var R = {
     huzo: function () {
-      return '<div class="ph" style="left:66px;top:58px;transform:rotate(-4deg)"><img src="assets/huzo-history-heat.jpg" alt=""></div>' +
+      return '<div class="ph" style="left:66px;top:58px;transform:rotate(-4deg)"><img src="assets/huzo-demo.jpg" alt=""></div>' +
         '<div class="ph" style="left:426px;top:58px;transform:rotate(4deg)"><img src="assets/huzo-insights.jpg" alt=""></div>' +
         '<div class="ph" style="left:246px;top:30px;z-index:2"><img src="assets/huzo-dashboard.jpg" alt=""></div>';
     },
